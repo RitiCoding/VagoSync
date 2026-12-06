@@ -1,0 +1,808 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1abed732-7b48-4150-9b5e-5385bdc1f4f3")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 139.7 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "566e3b49-8e1f-47a1-8ef8-ac94d0543b8f")
+	)
+	(junction
+		(at 139.7 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "593d6b96-731b-44a6-a337-2323ec37aa5f")
+	)
+	(junction
+		(at 137.16 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82681ae3-69a9-4ce9-b2aa-5b25e4f4e61d")
+	)
+	(junction
+		(at 142.24 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9266d07-cf97-4bd6-9276-15659ec0731c")
+	)
+	(no_connect
+		(at 143.51 85.09)
+		(uuid "1d6daa36-02c2-4129-971b-468af645ac26")
+	)
+	(no_connect
+		(at 143.51 88.9)
+		(uuid "45ba52fb-cb4c-4c44-be1e-6423fd7f560d")
+	)
+	(no_connect
+		(at 143.51 77.47)
+		(uuid "eb780eb1-577a-44eb-9a94-80dde9ac62a9")
+	)
+	(no_connect
+		(at 135.89 85.09)
+		(uuid "ffc1f015-a690-408b-9601-aa76ae51eeeb")
+	)
+	(wire
+		(pts
+			(xy 135.89 105.41) (xy 139.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "121e8bb5-ff15-4efd-9dce-b89c3b6e708b")
+	)
+	(wire
+		(pts
+			(xy 139.7 88.9) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12b5b891-2118-4987-8197-6c621519a36e")
+	)
+	(wire
+		(pts
+			(xy 165.1 109.22) (xy 167.64 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "185496da-48c5-42d5-80dc-593969d0432f")
+	)
+	(wire
+		(pts
+			(xy 165.1 92.71) (xy 166.37 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21a25760-8a2d-4316-a264-e9100c4b6e15")
+	)
+	(wire
+		(pts
+			(xy 151.13 95.25) (xy 151.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cb3e3e4-f811-4e2a-a978-cf730cf5dedc")
+	)
+	(wire
+		(pts
+			(xy 135.89 116.84) (xy 143.51 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efcae56-6596-47b7-89aa-4b4a9f41cd22")
+	)
+	(wire
+		(pts
+			(xy 137.16 109.22) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed2a2c9-b27e-4154-a944-49d541c06a30")
+	)
+	(wire
+		(pts
+			(xy 135.89 88.9) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52bc95a2-4309-420f-ae57-b9363f4a3168")
+	)
+	(wire
+		(pts
+			(xy 135.89 113.03) (xy 143.51 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "556d46f1-759c-41e9-8947-7fe90cb91300")
+	)
+	(wire
+		(pts
+			(xy 166.37 105.41) (xy 166.37 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc69877-34b4-470a-ad5f-29eaa41235ec")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 165.1 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ce6a29-d4ba-4894-aef8-b8685b7505c8")
+	)
+	(wire
+		(pts
+			(xy 165.1 105.41) (xy 166.37 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69c80fad-a6ff-4c19-bd65-1f7f41cae528")
+	)
+	(wire
+		(pts
+			(xy 167.64 109.22) (xy 167.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72ebd319-b33e-4c68-b403-61bb8bc86c03")
+	)
+	(wire
+		(pts
+			(xy 137.16 92.71) (xy 137.16 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78b548c7-5ded-4012-9a33-f5ef94036330")
+	)
+	(wire
+		(pts
+			(xy 135.89 120.65) (xy 143.51 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8140b6b1-0f50-46c8-9f1a-46d8e381a616")
+	)
+	(wire
+		(pts
+			(xy 151.13 99.06) (xy 142.24 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82ab6d22-3ac0-47fb-92b3-a8117a33d8a2")
+	)
+	(wire
+		(pts
+			(xy 142.24 109.22) (xy 143.51 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "925d4a04-d93e-44f6-972f-733e90a7a697")
+	)
+	(wire
+		(pts
+			(xy 135.89 81.28) (xy 143.51 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9545ea1e-564d-46ac-ade4-9e2a146d8a8a")
+	)
+	(wire
+		(pts
+			(xy 143.51 92.71) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1db817d-72e5-438f-9dbc-696cd971ebd9")
+	)
+	(wire
+		(pts
+			(xy 135.89 92.71) (xy 137.16 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0b2436e-c327-4e63-b295-bd9efad73fb1")
+	)
+	(wire
+		(pts
+			(xy 139.7 92.71) (xy 139.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ac03a8-b349-4eda-a6e7-45da3309eea6")
+	)
+	(wire
+		(pts
+			(xy 135.89 109.22) (xy 137.16 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7dd236e-9ae6-4f2e-99ab-47731aa48017")
+	)
+	(wire
+		(pts
+			(xy 168.91 85.09) (xy 165.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3078439-becc-4bfa-be93-5db39dc0d45a")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 143.51 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5508640-3dff-4f37-84cc-fc4b51e73d53")
+	)
+	(wire
+		(pts
+			(xy 135.89 124.46) (xy 143.51 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dce1da2b-e99c-42e1-9d01-339ae066ad8f")
+	)
+	(wire
+		(pts
+			(xy 165.1 113.03) (xy 168.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8a5ae44-fccf-4dc8-bb9f-c0f9f103cd14")
+	)
+	(wire
+		(pts
+			(xy 168.91 113.03) (xy 168.91 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf06c5e-c885-4204-8d09-259fcd22f9f3")
+	)
+	(wire
+		(pts
+			(xy 135.89 128.27) (xy 143.51 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f06afeed-bfc7-4df3-ae0b-35cf61c5d340")
+	)
+	(wire
+		(pts
+			(xy 142.24 99.06) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc2675bb-f4d0-40f5-a23f-109c6d609be3")
+	)
+	(sheet
+		(at 120.65 76.2)
+		(size 15.24 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0171bf46-7665-4d73-a9a5-bd099a3070d2")
+		(property "Sheetname" "Power"
+			(at 120.65 75.4884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 120.65 96.266 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+15V_STIM" output
+			(at 135.89 81.28 0)
+			(uuid "d9178b8c-041d-41f4-a958-ac0a603f6199")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" output
+			(at 135.89 92.71 0)
+			(uuid "4e6e11cc-5874-4a9b-89e3-4851849fe364")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBAT" input
+			(at 135.89 85.09 0)
+			(uuid "1e5322fb-3fa7-4d94-a57d-60f9d387db5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 135.89 88.9 0)
+			(uuid "f8ba4017-4db4-47ff-b9e2-557d6e25ce39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VagoSync"
+				(path "/1abed732-7b48-4150-9b5e-5385bdc1f4f3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 102.87)
+		(size 15.24 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0d2a01be-8503-46ce-9e35-43717da94b3c")
+		(property "Sheetname" "Sensors"
+			(at 120.65 102.108 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensors.kicad_sch"
+			(at 120.65 130.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 135.89 105.41 0)
+			(uuid "0ce372ce-c4ed-4d6c-b4c5-47578fad79d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 135.89 120.65 0)
+			(uuid "3ac25cf7-262e-4ee6-ba16-ddc8465223fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 135.89 124.46 0)
+			(uuid "2d0b9c37-7257-44ff-97ee-9a477c2e75fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GSR_SIG" output
+			(at 135.89 128.27 0)
+			(uuid "1c7233c3-361c-4d57-b002-59809b095025")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" input
+			(at 135.89 109.22 0)
+			(uuid "50da870c-d9c1-46bd-a4a4-b72fa7b8776a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ECG_SIG" output
+			(at 135.89 113.03 0)
+			(uuid "3fc01b08-6f18-45bf-8bbc-98f46c0268f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP_SIG" output
+			(at 135.89 116.84 0)
+			(uuid "3b333452-b886-480d-a7ed-30d52c3497b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VagoSync"
+				(path "/1abed732-7b48-4150-9b5e-5385bdc1f4f3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 76.2)
+		(size 21.59 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4ef5b32a-f977-42e1-911b-efdc774fb511")
+		(property "Sheetname" "Stim"
+			(at 143.51 75.438 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Stim.kicad_sch"
+			(at 143.51 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+15V_STIM" input
+			(at 143.51 81.28 180)
+			(uuid "26b3600c-7cb5-428e-966f-72347a81f5fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "E2" input
+			(at 143.51 85.09 180)
+			(uuid "e261e05e-3ac6-439e-a9ea-9bd206c313ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "E1" output
+			(at 143.51 88.9 180)
+			(uuid "1f49804b-9007-4809-b026-8bcd364148a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSET" input
+			(at 165.1 92.71 0)
+			(uuid "a39caf69-a732-434b-935b-8ecb90b2e387")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IOUT" input
+			(at 143.51 77.47 180)
+			(uuid "ebea43ad-b8c6-41cd-a8bd-2cebd924e5f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 143.51 92.71 180)
+			(uuid "9c30a7c3-eaf6-4e47-93cb-30db536208af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 151.13 95.25 270)
+			(uuid "07908146-d0a4-4a28-b8d9-f3647e109a02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN{slash}OUT 1" input
+			(at 165.1 88.9 0)
+			(uuid "c450b238-12d3-4c03-a707-e1a02db93b50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN{slash}OUT 2" input
+			(at 165.1 85.09 0)
+			(uuid "1f99d70d-c411-462a-ab49-fe31452e99d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "VagoSync"
+				(path "/1abed732-7b48-4150-9b5e-5385bdc1f4f3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 102.87)
+		(size 21.59 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e0bd04c4-a0e5-4e8b-9365-f9825cce2aa9")
+		(property "Sheetname" "MCU"
+			(at 143.51 102.1584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 143.51 130.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 143.51 120.65 180)
+			(uuid "6c1e58a2-cb0e-4396-b5ba-2a9f4b245621")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 143.51 124.46 180)
+			(uuid "f5519a87-2390-4fbf-b4f4-f5f688b521b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 143.51 105.41 180)
+			(uuid "ee19c824-17bf-4079-bfe4-980a30e30e85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GSR_SIG" input
+			(at 143.51 128.27 180)
+			(uuid "1a54f9b6-d7f8-4aa5-8b8a-5b4091297b6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 143.51 109.22 180)
+			(uuid "47658606-2051-4e78-8191-0453dc72443e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSET" output
+			(at 165.1 105.41 0)
+			(uuid "b3edcbc7-9b63-4f95-b193-ee384e94a57b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT{slash}IN 1" output
+			(at 165.1 109.22 0)
+			(uuid "31345251-838f-4b53-8976-a87fb4d52c89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT{slash}IN 2" output
+			(at 165.1 113.03 0)
+			(uuid "3b15fc24-36fc-4fc1-b826-c693c74169ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ECG_SIG" input
+			(at 143.51 113.03 180)
+			(uuid "b411c163-42e2-4525-bcc7-36652f799277")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP_SIG" input
+			(at 143.51 116.84 180)
+			(uuid "760e63d1-d51e-4904-b978-e665d7f32bef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "VagoSync"
+				(path "/1abed732-7b48-4150-9b5e-5385bdc1f4f3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
